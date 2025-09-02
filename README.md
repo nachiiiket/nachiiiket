@@ -5,11 +5,11 @@
 
 <h3 align="center">About Me</h3>  
 <ul>
-  <li>👨‍💻 GenAI & ML Engineer passionate about building intelligent systems and end-to-end AI solutions.</li>
-  <li>🎓 B.Tech. in Computer Science & Engineering from Sant Gadge Baba University (CGPA: 8.54).</li>
-  <li>💡 Experienced in <b>LLMs, RAG systems, IoT + AI pipelines, computer vision, and automation.</b></li>
-  <li>⚡ Built solutions that reduced computation from 30 minutes → 3 seconds, and improved industrial throughput by 20%.</li>
-  <li>🎮 When I’m not training models, I’m optimizing strategy games — still solving problems, just in a different arena.</li>
+  <li>GenAI & ML Engineer passionate about building intelligent systems and end-to-end AI solutions.</li>
+  <li>B.Tech. in Computer Science & Engineering from Sant Gadge Baba University (CGPA: 8.54).</li>
+  <li>Experienced in <b>LLMs, RAG systems, IoT + AI pipelines, computer vision, and automation.</b></li>
+  <li>Built solutions that reduced computation from 30 minutes → 3 seconds, and improved industrial throughput by 20%.</li>
+  <li>When I’m not training models, I’m optimizing strategy games still solving problems, just in a different arena.</li>
 </ul>  
 
 ---
@@ -108,5 +108,5 @@
 <p align="center">  
 Feel free to fork my projects, raise issues, or connect for collaboration opportunities.  
 <br>  
-<i>Always exploring — whether it’s datasets or new maps 🎮</i>  
+<i>Always exploring whether it’s datasets or new maps 🎮</i>  
 </p>  
