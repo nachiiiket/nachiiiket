@@ -1,112 +1,120 @@
 <div align="center">
-  <h1>Hello, Visitor 👋</h1>
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="banner" width="1000"/>
-</div>  
 
-<h3 align="center">About Me</h3>  
-<ul>
-  <li>GenAI & ML Engineer passionate about building intelligent systems and end-to-end AI solutions.</li>
-  <li>B.Tech. in Computer Science & Engineering from Sant Gadge Baba University (CGPA: 8.54).</li>
-  <li>Experienced in <b>LLMs, RAG systems, IoT + AI pipelines, computer vision, and automation.</b></li>
-  <li>Built solutions that reduced computation from 30 minutes → 3 seconds, and improved industrial throughput by 20%.</li>
-  <li>When I’m not training models, I’m optimizing strategy games still solving problems, just in a different arena.</li>
-</ul>  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Nachiket%20Yawalkar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=GenAI%20%7C%20Agentic%20AI%20%7C%20ML%20Engineer&descAlignY=55&descSize=20"/>
 
----
+<a href="https://www.linkedin.com/in/nachiiiket/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:yawalkarnachiket@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/nachiiiket"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.kaggle.com/nachiiiket"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 
-<h3 align="center">Experience</h3>  
+<img src="https://komarev.com/ghpvc/?username=nachiiiket&label=Profile%20Views&color=6a11cb&style=flat-square" alt="profile views"/>
 
-<h4>OptiEx IoT Solutions</h4>  
-<p><strong>AI/ML Engineer</strong> — Aug 2025 – Present</p>  
-<ul>
-  <li>Optimized manufacturing processes by integrating AI/ML automation.</li>
-  <li>Developed anomaly detection models, reducing downtime by <b>25–30%</b>.</li>
-  <li>Engineered IoT data pipelines powering client production dashboards.</li>
-</ul>  
+</div>
 
-<h4>Freelance</h4>  
-<p><strong>AI Consultant</strong> — Mar 2025 – Aug 2025</p>  
-<ul>
-  <li>Built enterprise-grade <b>RAG chatbot</b> trained on 500+ documents.</li>
-  <li>Implemented semantic search with <b>FAISS + OpenAI embeddings</b>, achieving <b>92% accuracy</b>.</li>
-  <li>Tech Stack: Python, LangChain, GPT-4, FastAPI, Docker, Kubernetes, HuggingFace.</li>
-</ul>  
+<br/>
 
-<h4>Dassault Systèmes Solution Labs</h4>  
-<p><strong>AI/ML Engineer</strong> — Feb 2024 – Jan 2025</p>  
-<ul>
-  <li>Developed AI tool integrated with <b>Abaqus</b>, reducing compute time from 30 min → <b>3 sec</b>.</li>
-  <li>Achieved <b>98% prediction accuracy</b> for material properties.</li>
-  <li>Presented solution at Dassault Systèmes Townhall.</li>
-</ul>  
+## 🚀 About Me
 
-<h4>Ai4M Technology Pvt. Ltd.</h4>  
-<p><strong>Machine Learning Intern</strong> — Aug 2023 – Jan 2024</p>  
-<ul>
-  <li>Developed <b>YOLOv7-based CV solution</b> to improve production quality.</li>
-  <li>Automated security checks, reducing human errors in manufacturing.</li>
-  <li>Enhanced workflow efficiency, improving monitoring accuracy by <b>30%</b>.</li>
-</ul>  
+<img align="right" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
+
+- 🔭 **GenAI & ML Engineer** building intelligent, end-to-end AI systems
+- 🎓 B.Tech in Computer Science & Engineering, Sant Gadge Baba University — **CGPA: 8.54**
+- 🧠 Deep experience with **LLMs, RAG pipelines, Agentic AI, IoT + AI pipelines, and Computer Vision**
+- ⚡ Shipped solutions that cut computation time from **30 min → 3 sec**, boosting industrial throughput by **20%**
+- 🎮 When I'm not training models, I'm min-maxing strategy games — still solving problems, just a different arena
+- 📫 Always open to collaborating on RAG systems, agentic workflows, or applied ML projects
+
+<br clear="right"/>
 
 ---
 
-<h3 align="center">Tech Stack</h3>  
+## 💼 Experience
 
-<p align="center">  
-<h4>Programming Languages</h4>  
-<span>  
-<img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python"/>  
-<img src="https://img.shields.io/badge/-SQL-black?style=flat-square&logo=postgresql"/>  
-</span>  
-</p>  
+### 🏭 AI/ML Engineer · OptiEx IoT Solutions
+`Aug 2025 – Present`
+- Optimized manufacturing processes by integrating AI/ML automation
+- Developed anomaly detection models, reducing downtime by **25–30%**
+- Engineered IoT data pipelines powering client production dashboards
 
-<p align="center">  
-<h4>Frameworks & Libraries</h4>  
-<span>  
-<img src="https://img.shields.io/badge/TensorFlow-black?style=flat-square&logo=TensorFlow"/>  
-<img src="https://img.shields.io/badge/scikit--learn-black?style=flat-square&logo=scikit-learn"/>  
-<img src="https://img.shields.io/badge/Pandas-black?style=flat-square&logo=pandas"/>  
-<img src="https://img.shields.io/badge/Numpy-black?style=flat-square&logo=numpy"/>  
-<img src="https://img.shields.io/badge/OpenCV-black?style=flat-square&logo=opencv"/>  
-<img src="https://img.shields.io/badge/LangChain-black?style=flat-square&logo=chainlink"/>  
-<img src="https://img.shields.io/badge/HuggingFace-black?style=flat-square&logo=huggingface"/>  
-<img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"/>  
-</span>  
-</p>  
+### 🤖 AI Consultant · Freelance
+`Mar 2025 – Aug 2025`
+- Built enterprise-grade **RAG chatbot** trained on 500+ documents
+- Implemented semantic search with **FAISS + OpenAI embeddings**, achieving **92% accuracy**
+- Tech Stack: `Python` `LangChain` `GPT-4` `FastAPI` `Docker` `Kubernetes` `HuggingFace`
 
-<p align="center">  
-<h4>Tools & Platforms</h4>  
-<span>  
-<img src="https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker"/>  
-<img src="https://img.shields.io/badge/-Kubernetes-black?style=flat-square&logo=kubernetes"/>  
-<img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git"/>  
-<img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github"/>  
-<img src="https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux"/>  
-<img src="https://img.shields.io/badge/-Ubuntu-black?style=flat-square&logo=ubuntu"/>  
-</span>  
-</p>  
+### 🛠️ AI/ML Engineer · Dassault Systèmes Solution Labs
+`Feb 2024 – Jan 2025`
+- Developed AI tool integrated with **Abaqus**, reducing compute time from 30 min → **3 sec**
+- Achieved **98% prediction accuracy** for material properties
+- Presented solution at Dassault Systèmes Townhall
+
+### 👁️ Machine Learning Intern · Ai4M Technology Pvt. Ltd.
+`Aug 2023 – Jan 2024`
+- Developed **YOLOv7-based CV solution** to improve production quality
+- Automated security checks, reducing human errors in manufacturing
+- Enhanced workflow efficiency, improving monitoring accuracy by **30%**
 
 ---
 
-<h3 align="center">Connect with Me</h3>  
+## 🧰 Tech Stack
 
-<p align="center">  
-<a href="https://www.linkedin.com/in/nachiiiket/" target="_blank">  
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white"/>  
-</a>  
-<a href="mailto:yawalkarnachiket@gmail.com" target="_blank">  
-<img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>  
-</a>  
-<a href="https://github.com/nachiiiket" target="_blank">  
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>  
-</a>  
-<a href="https://www.kaggle.com/" target="_blank">  
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>  
-</a>  
-</p>  
+**Languages**
 
-<p align="center">  
-Feel free to fork my projects, raise issues, or connect for collaboration opportunities.  
-<br>  
-<i>Always exploring whether it’s datasets or new maps 🎮</i>  
-</p>  
+<img src="https://skillicons.dev/icons?i=py,cpp,postgres"/>
+
+**GenAI & Agentic AI**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CrewAI-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,fastapi,django"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+**Cloud & LLMOps**
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge"/>
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,ubuntu"/>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=nachiiiket&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nachiiiket&layout=compact&theme=tokyonight&hide_border=true"/> -->
+
+<img src="https://streak-stats.demolab.com/?user=nachiiiket&theme=tokyonight&hide_border=true"/>
+
+<!-- <img src="https://github-profile-trophy.vercel.app/?username=nachiiiket&theme=tokyonight&no-frame=true&row=1&column=6"/> -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's build something intelligent together
+
+Feel free to fork my projects, raise issues, or reach out for collaboration.
+
+<i>Always exploring — whether it's datasets or new maps 🎮</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer"/>
+
+</div>
