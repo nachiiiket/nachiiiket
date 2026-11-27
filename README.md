@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6e40c9&height=200&section=header&text=Nachiket%20Yawalkar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Generative%20%26%20Agentic%20AI&descAlignY=56&descSize=18" width="100%" alt="Nachiket Yawalkar"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6e40c9&height=200&section=header&text=Nachiket%20Yawalkar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Generative%20and%20Agentic%20AI&descAlignY=56&descSize=18" width="100%" alt="Nachiket Yawalkar"/>
 
 <div align="center">
 
@@ -9,23 +9,23 @@
 <a href="https://www.kaggle.com/nachiiiket"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 <a href="mailto:yawalkarnachiket@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<sub>📍 Pune, India</sub>
+<sub>Pune, India</sub>
 
 </div>
 
 <br/>
 
-### 🧠 About
+### About
 
 I design and ship applied AI systems that move real metrics. My work spans **LLMs, retrieval-augmented generation, agentic workflows, computer vision and IoT + AI pipelines**, with a focus on taking models from notebook to production.
 
-- ⚡ Cut an engineering simulation workflow from **30 minutes to 3 seconds** with **98% prediction accuracy**
-- 🏭 Built anomaly detection that reduced manufacturing downtime by **25–30%**
-- 🎓 B.Tech in Computer Science & Engineering, Sant Gadge Baba University — CGPA **8.54**
+- Cut an engineering simulation workflow from **30 minutes to 3 seconds** with **98% prediction accuracy**
+- Built anomaly detection that reduced manufacturing downtime by **25–30%**
+- B.Tech in Computer Science & Engineering, Sant Gadge Baba University — CGPA **8.54**
 
 <br/>
 
-### 💼 Experience
+### Experience
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
@@ -50,7 +50,7 @@ I design and ship applied AI systems that move real metrics. My work spans **LLM
 
 <br/>
 
-### 🚀 Selected Work
+### Selected Work
 
 | Project | Description |
 | :--- | :--- |
@@ -63,7 +63,7 @@ I design and ship applied AI systems that move real metrics. My work spans **LLM
 
 <br/>
 
-### 🛠️ Toolkit
+### Toolkit
 
 <div align="center">
 
@@ -87,7 +87,7 @@ I design and ship applied AI systems that move real metrics. My work spans **LLM
 
 <br/>
 
-### 📊 GitHub Activity
+### GitHub Activity
 
 <div align="center">
 
