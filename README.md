@@ -1,35 +1,31 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6e40c9&height=200&section=header&text=Nachiket%20Yawalkar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Generative%20%26%20Agentic%20AI&descAlignY=56&descSize=18" width="100%" alt="Nachiket Yawalkar"/>
+
 <div align="center">
 
-# Nachiket Yawalkar
-
-**AI/ML Engineer · Generative & Agentic AI**
-
-Building end-to-end AI systems — from LLM and RAG pipelines to computer vision and industrial IoT.
-
-<br/>
+<a href="https://github.com/nachiiiket"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+LLM%2C+RAG+and+agentic+AI+systems;Computer+vision+with+YOLO+and+OpenCV;Industrial+IoT+%2B+AI+pipelines;From+notebook+to+production" alt="Typing SVG"/></a>
 
 <a href="https://nachiiiket.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-6e40c9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/nachiiiket/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.kaggle.com/nachiiiket"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 <a href="mailto:yawalkarnachiket@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<sub>Pune, India</sub>
+<sub>📍 Pune, India</sub>
 
 </div>
 
 <br/>
 
-### About
+### 🧠 About
 
 I design and ship applied AI systems that move real metrics. My work spans **LLMs, retrieval-augmented generation, agentic workflows, computer vision and IoT + AI pipelines**, with a focus on taking models from notebook to production.
 
-- Cut an engineering simulation workflow from **30 minutes to 3 seconds** with **98% prediction accuracy**
-- Built anomaly detection that reduced manufacturing downtime by **25–30%**
-- B.Tech in Computer Science & Engineering, Sant Gadge Baba University — CGPA **8.54**
+- ⚡ Cut an engineering simulation workflow from **30 minutes to 3 seconds** with **98% prediction accuracy**
+- 🏭 Built anomaly detection that reduced manufacturing downtime by **25–30%**
+- 🎓 B.Tech in Computer Science & Engineering, Sant Gadge Baba University — CGPA **8.54**
 
 <br/>
 
-### Experience
+### 💼 Experience
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
@@ -54,7 +50,7 @@ I design and ship applied AI systems that move real metrics. My work spans **LLM
 
 <br/>
 
-### Selected Work
+### 🚀 Selected Work
 
 | Project | Description |
 | :--- | :--- |
@@ -67,20 +63,43 @@ I design and ship applied AI systems that move real metrics. My work spans **LLM
 
 <br/>
 
-### Toolkit
+### 🛠️ Toolkit
 
-| | |
-| :--- | :--- |
-| **Languages** | Python · C++ · SQL |
-| **GenAI & Agents** | LangChain · LangGraph · CrewAI · AutoGen · OpenAI · Gemini · Hugging Face |
-| **ML & Vision** | TensorFlow · scikit-learn · OpenCV · YOLO · Pandas · NumPy |
-| **Retrieval** | FAISS · embeddings · RAG pipelines |
-| **Backend** | FastAPI · Django · PostgreSQL |
-| **Cloud & MLOps** | AWS · Azure · Google Cloud · Docker · Kubernetes · LangSmith |
-| **Tools** | Git · GitHub · Linux |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,tensorflow,sklearn,opencv,fastapi,django,postgres,aws,azure,gcp,docker,kubernetes,git,github,linux&perline=8" alt="Tech stack"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI"/>
+<img src="https://img.shields.io/badge/AutoGen-5C2D91?style=flat-square" alt="AutoGen"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
+<img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black" alt="YOLO"/>
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square" alt="LangSmith"/>
+
+</div>
+
+<br/>
+
+### 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=nachiiiket&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="GitHub streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nachiiiket&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" height="165" alt="Top languages"/>
+
+</div>
 
 <br/>
 
 <div align="center">
 <sub>Open to collaboration on RAG systems, agentic workflows and applied ML — <a href="mailto:yawalkarnachiket@gmail.com">get in touch</a>.</sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:1a1b27&height=110&section=footer" width="100%" alt=""/>
