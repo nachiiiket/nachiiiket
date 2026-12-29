@@ -29,7 +29,7 @@
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
-| **AI Consultant** | Freelance | Oct 2026 – Present |
+| **AI Consultant** | OxAgile Inc | Oct 2026 – Present |
 | **AI/ML Engineer** | Optiex IOT Solutions | Aug 2025 – Aug 2026 |
 | **AI Consultant** | Freelance | Mar 2025 – Aug 2025 |
 | **AI/ML Engineer** | Dassault Systèmes Solution Labs | Feb 2024 – Jan 2025 |
