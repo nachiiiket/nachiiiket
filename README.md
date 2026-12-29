@@ -77,7 +77,6 @@
 | Project | Description |
 | :--- | :--- |
 | [**erp-bot**](https://github.com/nachiiiket/erp-bot) | Conversational AI analytics and decision-intelligence platform over ERP sales data |
-| [**tradebook**](https://github.com/nachiiiket/tradebook) | Full-stack trading journal with strategy tracking, analytics and an AI trade coach |
 | [**matchtrader-tradecopier**](https://github.com/nachiiiket/matchtrader-tradecopier) | FastAPI dashboard and engine that mirrors trades from a master account to many follower accounts |
 | [**linkedin_job_finder**](https://github.com/nachiiiket/linkedin_job_finder) | Automated LinkedIn job and hiring-post search with structured tracking |
 | [**Fish-Detection-using-yolov5v7v8**](https://github.com/nachiiiket/Fish-Detection-using-yolov5v7v8) | Fish detection with YOLOv5, YOLOv7 and YOLOv8 |
